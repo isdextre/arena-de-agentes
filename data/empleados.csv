@@ -1,0 +1,63 @@
+empleado_id,area,nivel,region,salario,antiguedad_meses
+E-001,Comercial,Junior,Lima,3831.18,78
+E-002,Comercial,Semi senior,Norte,5147.33,19
+E-003,Comercial,Senior,Sur,7301.73,59
+E-004,Comercial,Junior,Centro,4200.17,87
+E-005,Comercial,Semi senior,Lima,5441.64,93
+E-006,Comercial,Senior,Norte,7272.27,58
+E-007,Comercial,Junior,Sur,4154.35,22
+E-008,Comercial,Semi senior,Centro,5515.26,14
+E-009,Comercial,Senior,Lima,7433.82,72
+E-010,Comercial,Junior,Norte,4075.81,74
+E-011,Comercial,Semi senior,Sur,5228.55,33
+E-012,Comercial,Senior,Centro,6724.94,85
+E-013,Comercial,Junior,Lima,4170.02,87
+E-014,Comercial,Semi senior,Norte,5404.18,81
+E-015,Operaciones,Junior,Lima,3351.12,89
+E-016,Operaciones,Semi senior,Norte,4598.0,75
+E-017,Operaciones,Senior,Sur,6004.78,45
+E-018,Operaciones,Junior,Centro,3481.94,15
+E-019,Operaciones,Semi senior,Lima,4041.8,95
+E-020,Operaciones,Senior,Norte,5972.02,89
+E-021,Operaciones,Junior,Sur,3350.38,95
+E-022,Operaciones,Semi senior,Centro,4069.74,60
+E-023,Operaciones,Senior,Lima,6072.83,69
+E-024,Operaciones,Junior,Norte,3413.12,59
+E-025,Operaciones,Semi senior,Sur,4134.32,25
+E-026,Operaciones,Senior,Centro,5520.73,5
+E-027,Operaciones,Junior,Lima,3161.52,67
+E-028,Operaciones,Semi senior,Norte,4519.86,25
+E-029,Operaciones,Senior,Sur,6094.9,6
+E-030,Operaciones,Junior,Centro,3527.69,48
+E-031,Tecnologia,Junior,Lima,6496.72,41
+E-032,Tecnologia,Semi senior,Norte,8423.67,46
+E-033,Tecnologia,Senior,Sur,10762.8,93
+E-034,Tecnologia,Junior,Centro,6375.88,27
+E-035,Tecnologia,Semi senior,Lima,8398.91,79
+E-036,Tecnologia,Senior,Norte,11323.12,89
+E-037,Tecnologia,Junior,Sur,6451.59,21
+E-038,Tecnologia,Semi senior,Centro,7375.02,66
+E-039,Tecnologia,Senior,Lima,10407.24,84
+E-040,Tecnologia,Junior,Norte,6200.83,26
+E-041,Tecnologia,Semi senior,Sur,8426.9,7
+E-042,Tecnologia,Senior,Centro,11040.31,12
+E-043,Finanzas,Junior,Lima,5175.34,24
+E-044,Finanzas,Semi senior,Norte,6368.33,20
+E-045,Finanzas,Senior,Sur,8996.32,24
+E-046,Finanzas,Junior,Centro,5191.36,24
+E-047,Finanzas,Semi senior,Lima,6778.07,25
+E-048,Finanzas,Senior,Norte,9342.48,34
+E-049,Finanzas,Junior,Sur,5011.7,96
+E-050,Finanzas,Semi senior,Centro,6711.57,62
+E-051,Finanzas,Senior,Lima,8620.79,30
+E-052,Soporte,Junior,Lima,2986.5,77
+E-053,Soporte,Semi senior,Norte,3767.65,28
+E-054,Soporte,Senior,Sur,5153.16,9
+E-055,Soporte,Junior,Centro,2877.01,5
+E-056,Soporte,Semi senior,Lima,3817.19,64
+E-057,Soporte,Senior,Norte,5204.89,75
+E-058,Soporte,Junior,Sur,2988.6,37
+E-059,Soporte,Semi senior,Centro,3543.81,95
+E-060,Soporte,Senior,Lima,4703.51,54
+E-061,Soporte,Junior,Norte,2665.92,13
+E-062,Soporte,Semi senior,Sur,3386.02,5

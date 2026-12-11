@@ -1,0 +1,78 @@
+# ---------------------------------------------------------------
+# SECRETOS — nunca subir al repositorio
+# ---------------------------------------------------------------
+.env
+.env.local
+.env.*.local
+*.key
+secrets.toml
+.streamlit/secrets.toml
+
+# ---------------------------------------------------------------
+# Resultados de ejecuciones reales (pueden ser grandes; se publican
+# aparte si se decide). El ledger de gasto es local por definición.
+# ---------------------------------------------------------------
+results/*.jsonl
+results/*.parquet
+results/raw/
+spend_ledger.json
+.arena_spend.json
+
+# ---------------------------------------------------------------
+# Python
+# ---------------------------------------------------------------
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Entornos virtuales
+.venv/
+venv/
+env/
+ENV/
+
+# Testing / cobertura
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+.nox/
+.mypy_cache/
+.ruff_cache/
+
+# Notebooks
+.ipynb_checkpoints/
+
+# Streamlit
+.streamlit/cache/
+
+# ---------------------------------------------------------------
+# Editores y sistema operativo
+# ---------------------------------------------------------------
+.vscode/*
+!.vscode/settings.json
+!.vscode/extensions.json
+.idea/
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+.DS_Store

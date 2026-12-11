@@ -1,0 +1,31 @@
+# ===============================================================
+# ARENA DE AGENTES — dependencias
+# ===============================================================
+# Todo corre en Python, dentro de VS Code. Sin web, sin React,
+# sin Streamlit, sin Pygame.
+
+# --- Cliente del modelo ---------------------------------------
+# Verificado contra openai 3.66.0: `client.responses` y
+# `client.models.list` presentes. Se acota el major porque la forma de
+# la Responses API cambió entre majors y no se ha probado en 1.x ni 2.x.
+openai>=3.0,<4
+python-dotenv>=1.0.1
+
+# --- Datos y herramientas -------------------------------------
+pandas>=2.2
+numpy>=1.26
+
+# --- Análisis estadístico -------------------------------------
+scipy>=1.13
+statsmodels>=0.14
+
+# --- Interfaz de terminal (TUI) -------------------------------
+# Textual trae Rich como dependencia, pero se declara explícito
+# porque el motor lo usa de forma directa en los reportes.
+# Verificado contra textual 8.2.8 y rich 15.0.0.
+textual>=8.0,<9
+rich>=14.0
+
+# --- Tests ----------------------------------------------------
+pytest>=8.2
+pytest-asyncio>=0.23      # workers asíncronos de Textual

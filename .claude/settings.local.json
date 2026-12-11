@@ -1,0 +1,35 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell(python --version)",
+      "PowerShell(python -c \"import sys; print\\(sys.executable\\)\")",
+      "PowerShell(python -c \"import pandas; print\\('pandas', pandas.__version__\\)\")",
+      "PowerShell(python -c \"import numpy; print\\('numpy', numpy.__version__\\)\")",
+      "PowerShell(python -c \"import pytest; print\\('pytest', pytest.__version__\\)\")",
+      "PowerShell(python \"F:\\\\REPO\\\\py-day\\\\data\\\\make_datasets.py\")",
+      "PowerShell(python \"C:\\\\Users\\\\JHOSSEP\\\\AppData\\\\Local\\\\Temp\\\\claude\\\\F--REPO-py-day\\\\093097a9-ee5a-4041-829b-af3123913f7d\\\\scratchpad\\\\probe.py\")",
+      "PowerShell(python \"C:\\\\Users\\\\JHOSSEP\\\\AppData\\\\Local\\\\Temp\\\\claude\\\\F--REPO-py-day\\\\093097a9-ee5a-4041-829b-af3123913f7d\\\\scratchpad\\\\probe2.py\")",
+      "PowerShell($env:PYTHONIOENCODING='utf-8'; python \"F:\\\\REPO\\\\py-day\\\\benchmark.py\")",
+      "PowerShell($env:PYTHONIOENCODING='utf-8'; python -m pytest \"F:\\\\REPO\\\\py-day\\\\tests\" -q 2>&1 | Select-Object -Last 40)",
+      "PowerShell($env:PYTHONIOENCODING='utf-8'; python -m pytest \"F:\\\\REPO\\\\py-day\\\\tests\" -q 2>&1 | Select-Object -Last 25)",
+      "PowerShell($env:PYTHONIOENCODING='utf-8'; cd F:\\\\REPO\\\\py-day; python -m pytest 2>&1 | Select-Object -Last 6; Write-Output \"`n--- Estructura ---\"; Get-ChildItem -Recurse -File -Force | Where-Object { $_.FullName -notmatch '__pycache__|\\\\.pytest_cache' } | ForEach-Object { $_.FullName.Replace\\(\"F:\\\\REPO\\\\py-day\\\\\",\"\"\\) + \"  \\(\" + $_.Length + \" b\\)\" })",
+      "PowerShell(python -c \"import dotenv; print\\('dotenv', dotenv.__version__ if hasattr\\(dotenv,'__version__'\\) else 'ok'\\)\" 2>&1)",
+      "PowerShell(python -c \"import openai; print\\('openai', openai.__version__\\)\" 2>&1)",
+      "PowerShell(python -c \"import textual; print\\('textual', textual.__version__\\)\" 2>&1)",
+      "PowerShell(python -c \"import rich; print\\('rich', rich.__version__\\)\" 2>&1)",
+      "PowerShell(cd F:\\\\REPO\\\\py-day; $env:PYTHONIOENCODING='utf-8'; python -m pytest 2>&1 | Select-Object -Last 45)",
+      "PowerShell(cd F:\\\\REPO\\\\py-day; $env:PYTHONIOENCODING='utf-8'; python -m pytest 2>&1 | Select-Object -Last 8; Write-Output \"`n=== config.py ===\"; python config.py; Write-Output \"`n=== spend_ledger.py ===\"; python spend_ledger.py)",
+      "PowerShell(cd F:\\\\REPO\\\\py-day; $env:PYTHONIOENCODING='utf-8'; python -m pytest 2>&1 | Select-Object -Last 4; Write-Output \"`n--- Archivos ---\"; Get-ChildItem -Recurse -File -Force | Where-Object { $_.FullName -notmatch '__pycache__|\\\\.pytest_cache|\\\\.claude' } | ForEach-Object { \"{0,-42} {1,8:N0} b\" -f $_.FullName.Replace\\(\"F:\\\\REPO\\\\py-day\\\\\",\"\"\\), $_.Length })",
+      "PowerShell(cd F:\\\\REPO\\\\py-day; $env:PYTHONIOENCODING='utf-8'; python \"C:\\\\Users\\\\JHOSSEP\\\\AppData\\\\Local\\\\Temp\\\\claude\\\\F--REPO-py-day\\\\093097a9-ee5a-4041-829b-af3123913f7d\\\\scratchpad\\\\check_model.py\" 2>&1)",
+      "PowerShell(cd F:\\\\REPO\\\\py-day; $env:PYTHONIOENCODING='utf-8'; python \"C:\\\\Users\\\\JHOSSEP\\\\AppData\\\\Local\\\\Temp\\\\claude\\\\F--REPO-py-day\\\\093097a9-ee5a-4041-829b-af3123913f7d\\\\scratchpad\\\\probe_api.py\" 2>&1)",
+      "PowerShell(cd F:\\\\REPO\\\\py-day; $env:PYTHONIOENCODING='utf-8'; python \"C:\\\\Users\\\\JHOSSEP\\\\AppData\\\\Local\\\\Temp\\\\claude\\\\F--REPO-py-day\\\\093097a9-ee5a-4041-829b-af3123913f7d\\\\scratchpad\\\\record_probe.py\")",
+      "PowerShell(cd F:\\\\REPO\\\\py-day; $env:PYTHONIOENCODING='utf-8'; python -m pytest 2>&1 | Select-Object -Last 8)",
+      "PowerShell(cd F:\\\\REPO\\\\py-day; $env:PYTHONIOENCODING='utf-8'; python -m pytest 2>&1 | Select-Object -Last 6; Write-Output \"`n=== .env esta ignorado? ===\"; Select-String -Path .gitignore -Pattern '^\\\\.env$' -SimpleMatch | ForEach-Object { \"  OK: patron '$\\($_.Line\\)' en .gitignore \\(linea $\\($_.LineNumber\\)\\)\" })",
+      "PowerShell(cd F:\\\\REPO\\\\py-day; Write-Output \"=== Patrones de secreto en .gitignore ===\"; Select-String -Path .gitignore -Pattern '^\\\\.env' | ForEach-Object { \"  linea $\\($_.LineNumber\\): $\\($_.Line\\)\" }; Write-Output \"`n=== .env existe en disco? ===\"; if \\(Test-Path .env\\) { \"  si, $\\(\\(Get-Item .env\\).Length\\) bytes\" } else { \"  no\" }; Write-Output \"`n=== git ve el repo? ===\"; git rev-parse --is-inside-work-tree 2>&1)",
+      "PowerShell(cd F:\\\\REPO\\\\py-day; $env:PYTHONIOENCODING='utf-8'; python tools.py)",
+      "PowerShell(cd F:\\\\REPO\\\\py-day; $env:PYTHONIOENCODING='utf-8'; python -m pytest tests/test_tools.py 2>&1 | Select-Object -Last 45)",
+      "PowerShell(cd F:\\\\REPO\\\\py-day; $env:PYTHONIOENCODING='utf-8'; python -m pytest tests/test_tools.py 2>&1 | Select-Object -Last 25)",
+      "PowerShell(cd F:\\\\REPO\\\\py-day; $env:PYTHONIOENCODING='utf-8'; python -m pytest 2>&1 | Select-Object -Last 6; Write-Output \"\"; python -c \"import tools; print\\('min\\(3, 1, 2\\) =', tools.calculator\\('min\\(3, 1, 2\\)'\\)\\); print\\('round\\(2.567, 2\\) =', tools.calculator\\('round\\(2.567, 2\\)'\\)\\)\")"
+    ]
+  }
+}

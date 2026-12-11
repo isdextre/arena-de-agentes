@@ -101,7 +101,7 @@ python -m venv .venv
 .\.venv\Scripts\Activate.ps1
 pip install -r requirements.txt
 
-# 2. Tu clave de OpenAI
+# 2. Tu clave de OpenAI (opcional, funciona sin ella)
 Copy-Item .env.example .env
 #    Abre .env y pega tu clave en OPENAI_API_KEY.
 #    .env está en .gitignore: no se sube al repositorio.
@@ -114,13 +114,37 @@ python -m pytest
 python config.py           # valida límites, precios y regla de decisión
 python benchmark.py        # imprime la grilla del diseño
 
-# 5. Arrancar la Arena (un solo comando)
+# 5. EJECUTAR LA DEMO PONENCIA (PILOT mode)
+python runner.py
+
+# 6. (Futuro) Arrancar la Arena interactiva
 python arena.py
 ```
 
 > **Nunca pongas la clave en el código ni en el notebook.** Se lee de `.env`
 > mediante `python-dotenv`. El único archivo con nombre de clave que se
 > versiona es `.env.example`, y va vacío.
+
+### PILOT mode (Demo para la ponencia)
+
+```powershell
+python runner.py
+```
+
+Ejecuta las **4 batallas de demostración** contra los **4 agentes**:
+
+- ✅ Baseline (1 call, control experimental)
+- ✅ ReAct (loop reflexivo)
+- ✅ Plan-and-Execute (plan una vez, ejecuta secuencial)
+- ✅ Multiagent (3 roles, 1 presupuesto compartido, verifica)
+
+**Resultado:** tabla con ganadores, estadísticas, costos USD.
+
+**Presupuesto:** 15 calls, 8,000 tokens, 120 seg **por combate**.
+
+**API:** real si tienes clave en `.env`, simulado si no.
+
+Ver [QUICKSTART.md](QUICKSTART.md) para más detalles.
 
 ---
 
